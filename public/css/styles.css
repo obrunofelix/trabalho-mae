@@ -1,0 +1,273 @@
+/* Resetando estilos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página - Definindo a tipografia global e fundo */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;  /* Fonte amigável para crianças */
+    background-color: #E1F5FE; /* Azul claro suave */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+    transition: background-color 0.5s ease;
+}
+
+/* Estilo do título principal em todas as páginas */
+h1 {
+    font-size: 3.5rem;
+    color: #FF4081;  /* Cor vibrante para destaque */
+    font-weight: 700;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+    animation: bounceIn 0.8s ease-out;
+}
+
+/* Animação do título */
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.3);
+        opacity: 0;
+    }
+    60% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Estilo do subtítulo e instruções em todas as páginas */
+p {
+    font-size: 1.4rem;
+    color: #444;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* Caixa de conteúdo (painel de perguntas) */
+.content {
+    background-color: #FFFFFF;
+    border-radius: 25px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 850px;
+    transition: transform 0.3s ease;
+}
+
+.content:hover {
+    transform: translateY(-8px); /* Efeito de leve elevação */
+}
+
+/* Estilos para as escolhas (inputs do tipo radio) */
+label {
+    display: block;
+    background-color: #FFEB3B;
+    border-radius: 15px;
+    padding: 20px 30px;
+    margin: 15px 0;
+    font-size: 1.4rem;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+label:hover {
+    background-color: #FFCA28;
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+/* Botão de envio */
+.button {
+    background-color: #FF4081;
+    color: white;
+    padding: 18px 36px;
+    font-size: 1.6rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    width: 100%;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #F50057;
+    transform: scale(1.1);
+}
+
+/* Resultado (feedback do usuário) */
+.result, .error {
+    padding: 20px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-top: 30px;
+    transition: opacity 0.5s ease;
+}
+
+.result {
+    background-color: #4CAF50;
+    color: white;
+    animation: fadeIn 0.8s forwards;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.error {
+    background-color: #F44336;
+    color: white;
+    animation: fadeIn 0.8s forwards;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Animação de fade-in para resultados */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Link para voltar */
+a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 18px 35px;
+    background-color: #00C853;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+a:hover {
+    background-color: #00E676;
+    transform: scale(1.05);
+}
+
+/* Efeito de transição suave */
+@keyframes scaleUp {
+    0% {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.content {
+    animation: scaleUp 0.5s ease-out;
+}
+
+/* Estilos específicos para a página inicial */
+#home {
+    padding: 30px 50px;
+    background-color: #FF4081;
+    color: white;
+    border-radius: 15px;
+    margin-top: 50px;
+}
+
+#home h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+}
+
+/* Estilos específicos para as páginas de navegação */
+.nav {
+    background-color: #FF4081;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+    margin-top: 30px;
+    font-size: 1.6rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav:hover {
+    background-color: #F50057;
+}
+
+/* Botão de navegação */
+.nav-button {
+    background-color: #00C853;
+    color: white;
+    padding: 18px 30px;
+    font-size: 1.4rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 20px;
+}
+
+.nav-button:hover {
+    background-color: #00E676;
+    transform: scale(1.05);
+}
+
+/* Estilo para os links de navegação */
+.nav-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 32px;
+    background-color: #00796B;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.4rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #004D40;
+    transform: scale(1.05);
+}
+
+/* Mensagens de resultado geral */
+.result, .error {
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    padding: 20px 30px;
+    margin-top: 20px;
+}
+
+.result {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.error {
+    background-color: #F44336;
+    color: white;
+}
